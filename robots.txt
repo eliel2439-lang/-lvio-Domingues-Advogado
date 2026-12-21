@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elviodomingues.adv.br/sitemap.xml
